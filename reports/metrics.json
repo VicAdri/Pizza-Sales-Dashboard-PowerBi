@@ -1,0 +1,107 @@
+{
+  "total_revenue": 817860.05,
+  "total_orders": 21350,
+  "pizzas_sold": 49574,
+  "trading_days": 358,
+  "avg_orders_per_day": 59.6,
+  "avg_pizzas_per_order": 2.32,
+  "avg_order_value": 38.31,
+  "orders_by_weekday": {
+    "Monday": 2794,
+    "Tuesday": 2973,
+    "Wednesday": 3024,
+    "Thursday": 3239,
+    "Friday": 3538,
+    "Saturday": 3158,
+    "Sunday": 2624
+  },
+  "orders_by_hour": {
+    "9": 1,
+    "10": 8,
+    "11": 1231,
+    "12": 2520,
+    "13": 2455,
+    "14": 1472,
+    "15": 1468,
+    "16": 1920,
+    "17": 2336,
+    "18": 2399,
+    "19": 2009,
+    "20": 1642,
+    "21": 1198,
+    "22": 663,
+    "23": 28
+  },
+  "orders_12_to_14": 6447,
+  "orders_17_to_19": 6744,
+  "share_12_to_14": 30.2,
+  "share_17_to_19": 31.6,
+  "revenue_by_month": {
+    "2015-01": 69793.3,
+    "2015-02": 65159.6,
+    "2015-03": 70397.1,
+    "2015-04": 68736.8,
+    "2015-05": 71402.75,
+    "2015-06": 68230.2,
+    "2015-07": 72557.9,
+    "2015-08": 68278.25,
+    "2015-09": 64180.05,
+    "2015-10": 64027.6,
+    "2015-11": 70395.35,
+    "2015-12": 64701.15
+  },
+  "top5_pizzas_revenue": {
+    "The Thai Chicken Pizza": 43434.25,
+    "The Barbecue Chicken Pizza": 42768.0,
+    "The California Chicken Pizza": 41409.5,
+    "The Classic Deluxe Pizza": 38180.5,
+    "The Spicy Italian Pizza": 34831.25
+  },
+  "bottom5_pizzas_revenue": {
+    "The Spinach Pesto Pizza": 15596.0,
+    "The Mediterranean Pizza": 15360.5,
+    "The Spinach Supreme Pizza": 15277.75,
+    "The Green Garden Pizza": 13955.75,
+    "The Brie Carre Pizza": 11588.5
+  },
+  "top5_pizzas_qty": {
+    "The Classic Deluxe Pizza": 2453,
+    "The Barbecue Chicken Pizza": 2432,
+    "The Hawaiian Pizza": 2422,
+    "The Pepperoni Pizza": 2418,
+    "The Thai Chicken Pizza": 2371
+  },
+  "bottom5_pizzas_qty": {
+    "The Soppressata Pizza": 961,
+    "The Spinach Supreme Pizza": 950,
+    "The Calabrese Pizza": 937,
+    "The Mediterranean Pizza": 934,
+    "The Brie Carre Pizza": 490
+  },
+  "category_revenue_share": {
+    "Chicken": 24.0,
+    "Classic": 26.9,
+    "Supreme": 25.5,
+    "Veggie": 23.7
+  },
+  "category_qty_share": {
+    "Chicken": 22.3,
+    "Classic": 30.0,
+    "Supreme": 24.2,
+    "Veggie": 23.5
+  },
+  "size_qty_share": {
+    "L": 38.2,
+    "M": 31.5,
+    "S": 29.1,
+    "XL": 1.1,
+    "XXL": 0.1
+  },
+  "size_revenue_share": {
+    "L": 45.9,
+    "M": 30.5,
+    "S": 21.8,
+    "XL": 1.7,
+    "XXL": 0.1
+  }
+}
