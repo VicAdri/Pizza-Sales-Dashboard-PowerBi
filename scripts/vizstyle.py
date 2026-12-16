@@ -51,16 +51,12 @@ plt.rcParams.update({
 def money(x, _=None, prefix="$"):
     if abs(x) >= 1e6:
         return f"{prefix}{x/1e6:.1f}M"
-    if abs(x) >= 1e4:
-        return f"{prefix}{x/1e3:.0f}K"
     if abs(x) >= 1e3:
         return f"{prefix}{x/1e3:.1f}K".replace(".0K", "K")
     return f"{prefix}{x:,.0f}"
 
 
 def thousands(x, _=None):
-    if abs(x) >= 1e4:
-        return f"{x/1e3:.0f}K"
     if abs(x) >= 1e3:
         return f"{x/1e3:.1f}K".replace(".0K", "K")
     return f"{x:,.0f}"

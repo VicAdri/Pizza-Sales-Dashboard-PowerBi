@@ -91,8 +91,8 @@ vs.save(fig, IMG / "orders_by_hour.png")
 # 2. Orders by weekday
 fig, ax = plt.subplots(figsize=(8, 4.2))
 short = [d[:3] for d in wd_order]
-vs.vbar(ax, short, list(wd.values), highlight={"Fri", "Sat"},
-        title="Fridays and Saturdays carry the week",
+vs.vbar(ax, short, list(wd.values), highlight={"Fri"},
+        title="Friday is the busiest day",
         sub="Total orders by day of week, 2015", yfmt=vs.thousands)
 vs.save(fig, IMG / "orders_by_weekday.png")
 
